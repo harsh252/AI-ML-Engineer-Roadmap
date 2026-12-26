@@ -44,4 +44,28 @@ student_age = 22
 9. Percentage calculation
 10. Checking variable types
 
+# Day 02 - Operators and Strings
+
+## Topics Covered
+- Arithmetic operators
+- Comparison operators
+- Assignment operators
+- Logical operators
+- String concatenation
+- String indexing
+- String slicing
+- String methods
+- f-strings
+
+## Important Concepts
+- / performs division.
+- // performs floor division.
+- % returns the remainder.
+- ** calculates power.
+- == compares two values.
+- and, or, not are logical operators.
+- Strings are immutable.
+- Indexing starts at 0.
+- Slicing excludes the ending index.
+- f-strings insert variables into strings.
 
